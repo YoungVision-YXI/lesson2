@@ -28,9 +28,29 @@ function createBook(title, author, pages, price = 50){
 
 const book2 = createBook("המרגל","יונה ספיר", 410);
 
+function renderBooks() {
 document.body.innerHTML = `
 <div style="display:flex;">
     ${bookCard(book)}
     ${bookCard(book2)}
+     <button onclick="giveDiscount()">הנחה</button>
   </div>
 `;
+}
+renderBooks();
+//ב4
+function discount(b, percent) {
+  b.price = b.price * (1 - percent / 100);
+}
+
+function giveDiscount() {
+  discount(book, 20);
+  renderBooks();
+}
+
+function addOne(n) {
+  return n + 1;
+}
+
+let x = 5;
+addOne(x);

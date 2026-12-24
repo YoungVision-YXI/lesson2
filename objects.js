@@ -11,8 +11,26 @@ book.price =70
 function bookCard(b){ 
       return `<div style="border:2px solid #333">
           <h3>${b.title}</h3>
-    <p>📏 ${b.price}ש"ח</p>
+           <p> ${b.author}</p>
+          <p> ${b.pages}</p>
+          <p>${b.price}ש"ח</p>
   </div>`;
 }
 
 document.body.innerHTML = bookCard(book);
+
+//ב3
+function createBook(title, author, pages, price = 50){ 
+    return { title, author, pages, price };
+
+
+}
+
+const book2 = createBook("המרגל","יונה ספיר", 410);
+
+document.body.innerHTML = `
+<div style="display:flex;">
+    ${bookCard(book)}
+    ${bookCard(book2)}
+  </div>
+`;

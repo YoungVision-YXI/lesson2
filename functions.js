@@ -13,3 +13,4 @@ function greetname(name, greeting = "שלום"){
 const calculate = (a, b, operation) => operation(a, b);
 calculate(6, 3, (x, y) => x * y);  
 calculate(6, 3, (x, y) => x + y); 
+
